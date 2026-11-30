@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --font-ar: 'Cairo', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-latin: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Warm Modern Productivity Light Palette */
+  --bg-canvas: #F8F3EA;
+  --surface-card: #FFFFFF;
+  --surface-card-hover: #FAF5ED;
+  --primary-terracotta: #B85C43;
+  --primary-hover: #A34E37;
+  --primary-subtle: #F7EDE9;
+  --warm-amber: #E0A044;
+  --warm-amber-subtle: #FBF4E6;
+  --sage-green: #718C72;
+  --sage-green-subtle: #EFF4EF;
+  --text-main: #302C29;
+  --text-muted: #79716B;
+  --text-light: #9C948B;
+  --border-subtle: #E8E0D2;
+  --border-highlight: #D8CEBD;
+  --shadow-warm: 0 4px 20px -2px rgba(48, 44, 41, 0.05), 0 2px 6px -1px rgba(48, 44, 41, 0.03);
+}
+
+.dark {
+  /* Warm Modern Productivity Dark Palette */
+  --bg-canvas: #202322;
+  --surface-card: #2C3230;
+  --surface-card-hover: #343C39;
+  --primary-terracotta: #E58C6D;
+  --primary-hover: #F09E82;
+  --primary-subtle: rgba(229, 140, 109, 0.14);
+  --warm-amber: #E0A044;
+  --warm-amber-subtle: rgba(224, 160, 68, 0.14);
+  --sage-green: #A8C5A5;
+  --sage-green-subtle: rgba(168, 197, 165, 0.14);
+  --text-main: #F4EEE5;
+  --text-muted: #A8A196;
+  --text-light: #7E776D;
+  --border-subtle: #3A4340;
+  --border-highlight: #48534F;
+  --shadow-warm: 0 4px 20px -2px rgba(0, 0, 0, 0.35), 0 2px 6px -1px rgba(0, 0, 0, 0.2);
+}
+
+@layer base {
+  html[lang="ar"] {
+    font-family: var(--font-ar);
+  }
+
+  html[lang="tr"] {
+    font-family: var(--font-latin);
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-main);
+    overflow-x: hidden;
+  }
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(121, 113, 107, 0.25);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(121, 113, 107, 0.45);
+}

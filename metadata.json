@@ -1,0 +1,6 @@
+{
+  "name": "SmartDay AI – منظّم يومك الذكي",
+  "description": "تطبيق ذكي لتنظيم المهام اليومية وتحديد الأولويات بمساعدة الذكاء الاصطناعي مع دعم كامل للغتين العربية والتركية والوضعين الليلي والنهاري.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
